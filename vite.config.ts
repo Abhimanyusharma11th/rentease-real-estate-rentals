@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     // GitHub Pages serves project sites from /<repo-name>/. Local dev stays at /.
-    base: process.env.GITHUB_ACTIONS ? '/rentease-real-estate-rental/' : '/',
+    base: process.env.GITHUB_ACTIONS ? '/rentease-real-estate-rentals/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
